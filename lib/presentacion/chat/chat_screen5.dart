@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-class ChatScreenRicardo extends StatelessWidget {
-  const ChatScreenRicardo({super.key});
+class ChatScreen5 extends StatelessWidget {
+  const ChatScreen5({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -10,7 +10,7 @@ class ChatScreenRicardo extends StatelessWidget {
         leading: Padding(
           padding: const EdgeInsets.all(4.0),
           child: CircleAvatar(
-            backgroundImage: NetworkImage('https://github.com/RicardoAstudillo05.png'),
+            backgroundImage: NetworkImage('https://avatars.githubusercontent.com/u/236285109'),
           ),
         ),
         title: Text('Ricardo Astudillo'),

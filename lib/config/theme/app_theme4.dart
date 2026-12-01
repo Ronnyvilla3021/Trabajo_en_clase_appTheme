@@ -1,7 +1,7 @@
-// Subido app_theme4 por Steven Ninasunta
+// Subido app_theme5 por Ricardo Astudillo
 import 'package:flutter/material.dart';
 
-const Color _customcolor = Color(0xFF00695C);
+const Color _customcolor = Color(0xFF1565C0);
 const List<Color> _colorThemes = [
   _customcolor,
   Colors.deepOrange,
@@ -12,9 +12,9 @@ const List<Color> _colorThemes = [
   Colors.blueGrey,
 ];
 
-class AppTheme4 {
+class AppTheme5 {
   final int selectedColor;
-  AppTheme4({this.selectedColor = 0})
+  AppTheme5({this.selectedColor = 0})
     : assert(
         selectedColor >= 0 && selectedColor <= _colorThemes.length - 1,
         'Seleccionar colores entre 0 y ${_colorThemes.length - 1}',

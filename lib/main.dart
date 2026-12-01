@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'config/theme/app_theme.dart'; 
-import 'presentacion/chat/chat_screen.dart'; // <-- 1. Importa el archivo ORIGINAL (sin el 1)
+import 'config/theme/app_theme5.dart';
+import 'presentacion/chat/chat_screen5.dart';
 
 void main() => runApp(const MyApp());
 
@@ -12,8 +12,8 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'Material App',
       debugShowCheckedModeBanner: false,
-      theme: AppTheme(selectedColor: 0).theme(), 
-      home: const ChatScreen(), // <-- 2. Llama a la clase ORIGINAL (sin el 1)
+      theme: AppTheme5(selectedColor: 0).theme(),
+      home: const ChatScreen5(),
     );
   }
 }
