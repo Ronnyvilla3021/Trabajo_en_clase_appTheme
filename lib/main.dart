@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'config/theme/app_theme.dart';
+// import 'config/theme/app_theme.dart';
+import 'config/theme/app_theme4.dart';
 void main() => runApp(const MyApp());
 
 // 1. Cambiamos a StatefulWidget
@@ -20,7 +21,9 @@ class _MyAppState extends State<MyApp> {
       title: 'Material App',
       debugShowCheckedModeBanner: false,
       // Usamos la variable aquí
-      theme: AppTheme(selectedColor: selectedColor).theme(), 
+      // theme: AppTheme(selectedColor: selectedColor).theme(),
+      // Subido app_theme4 por Steven Ninasunta
+      theme: AppTheme4(selectedColor: 1).theme(),
       home: Scaffold(
         appBar: AppBar(title: const Text('Jose Guerra APp Si No')),
         body: Center(
